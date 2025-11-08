@@ -1,45 +1,57 @@
-# Vue.js Docker環境
+# Vue.js Docker Development Environment
 
-Vue 3 + Vite + Dockerの開発環境です。
+A modern Vue.js development environment using Docker.
 
-## 使い方
+## Tech Stack
 
-### 1. Docker環境の起動
+- **Vue 3** - Progressive JavaScript Framework
+- **Vite** - Next Generation Frontend Tooling
+- **Node.js 20** (Alpine) - JavaScript Runtime
+- **Docker & Docker Compose** - Containerization
 
+## Getting Started
+
+### Prerequisites
+
+- Docker
+- Docker Compose
+
+### Running the Application
+
+1. **Start the Docker container**
 ```bash
 docker-compose up -d
 ```
 
-### 2. ブラウザでアクセス
+2. **Access the application**
 
-[http://localhost:5173](http://localhost:5173)
+Open your browser and navigate to [http://localhost:5173](http://localhost:5173)
 
-### 3. 停止
-
+3. **Stop the container**
 ```bash
 docker-compose down
 ```
 
-## コマンド
+## Development
 
-### 依存関係のインストール
+### Install dependencies
 ```bash
 docker-compose exec vue-app npm install
 ```
 
-### ビルド
+### Build for production
 ```bash
 docker-compose exec vue-app npm run build
 ```
 
-### コンテナのログ確認
+### View container logs
 ```bash
 docker-compose logs -f vue-app
 ```
 
-## 構成
+## Features
 
-- Vue 3
-- Vite
-- Node.js 20 (Alpine)
-- Docker / Docker Compose
+- Hot Module Replacement (HMR)
+- Volume mounting for live code updates
+- Optimized Docker setup with multi-stage awareness
+- Development-ready configuration
